@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Bead Studio</string>
+    <string name="home_title">拼豆工作台</string>
+    <string name="home_subtitle">先完成作品创建和编辑闭环，再逐步接入图片导入、Agent 和 Harness。</string>
+    <string name="primary_action">新建作品</string>
+    <string name="secondary_action">查看规划</string>
+    <string name="project_count_label">当前阶段</string>
+    <string name="project_count_value">工程骨架搭建中</string>
+    <string name="next_goal_label">下一目标</string>
+    <string name="next_goal_value">做出最小作品创建流程</string>
+    <string name="create_project_message">下一步会接入新建作品表单。</string>
+</resources>
+
